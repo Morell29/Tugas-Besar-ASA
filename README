@@ -1,0 +1,33 @@
+# Optimasi Watchlist Film Menggunakan Backtracking, Dynamic Programming, dan Genetic Algorithm
+
+## Author
+Moses Morell Yosefan (24060124130094)
+
+## Struktur Folder
+
+- Dataset.csv
+- dp_knapsack.py
+- backtracking_knapsack.py
+- genetic_knapsack.py
+- hasil_dp.md
+- hasil_backtracking.md
+- hasil_genetic.md
+
+## Cara Menjalankan
+
+python dp_knapsack.py
+
+python backtracking_knapsack.py
+
+python genetic_knapsack.py
+
+## Kapasitas Knapsack
+
+1260 menit (3 jam/hari × 7 hari)
+
+## Dataset
+
+50 film dengan atribut:
+- Film
+- Durasi
+- Cultural Score
